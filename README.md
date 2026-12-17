@@ -6,6 +6,6 @@ At FiinGroup, I work on FiinFund, an end-to-end investment management system. I'
 
 Previously, I worked in credit portfolio management at Mizuho Securities USA and equity research at SSI Securities. I hold graduate degrees from Harvard University and Pace University, alongside bachelor's degrees in Finance and Business Economics.
 
-My interests include global finance, emerging markets, digital assets, and practical applications of AI. On GitHub, I share personal projects exploring how technology can improve financial decision-making, product development, and everyday workflows.
+My interests include global finance, emerging markets, digital assets, and practical applications of AI
 
 [LinkedIn](https://www.linkedin.com/in/huy-nguyen-2022/) · [Projects](https://github.com/huyng2/product-finance-agent-skills)
